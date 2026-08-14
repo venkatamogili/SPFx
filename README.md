@@ -23,7 +23,34 @@ npm run build
 ```
 
 ## Deploy
-Upload `sharepoint/solution/nmi-people-search.sppkg` to the SharePoint App Catalog.
+Upload `sharepoint/solution/people-search.sppkg` to the SharePoint App Catalog.
+Step 1 — Build the package
+
+Output: people-search.sppkg
+Step 2 — Upload to App Catalog
+
+Go to your SharePoint App Catalog:
+https://<tenant>.sharepoint.com/sites/appcatalog/AppCatalog
+Click Upload → select people-search.sppkg
+Check ✓ "Make this solution available to all sites"
+Click Deploy
+Step 3 — Approve Graph API Permissions
+
+Go to SharePoint Admin Center → Advanced → API access
+Approve the pending requests:
+User.Read.All
+People.Read
+Presence.Read.All
+Step 4 — Add Web Part to Pages
+
+Results page (e.g. /sites/YourSite/SitePages/searchresults.aspx):
+
+Edit page → Add web part → search "People Search"
+Leave Results Page URL property empty
+Home page search widget:
+
+Add the "People Search" web part
+In web part properties, set Results Page URL to the results page URL above
 
 ## Microsoft Graph Permissions Required
 - `User.Read.All`
