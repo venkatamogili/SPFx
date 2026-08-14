@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "182b49d7-6829-4a16-b32c-3325f13ea86f",
+  "alias": "PeopleSearchWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "People Search" },
+    "description": { "default": "Search for people by name, email, or department" },
+    "officeFabricIconFontName": "ContactList",
+    "properties": {
+      "description": "PeopleSearch"
+    }
+  }]
+}

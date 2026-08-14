@@ -1,0 +1,4 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/core-build/typescript.schema.json",
+  "tsconfigPath": "./tsconfig.json"
+}

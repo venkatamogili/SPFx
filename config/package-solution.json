@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "nmi-people-search-client-side-solution",
+    "id": "88b92f29-e72b-4783-b408-4cb3bcec2b91",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "nmi-people-search description"
+      },
+      "longDescription": {
+        "default": "nmi-people-search description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "nmi-people-search Feature",
+        "description": "The feature that activates elements of the nmi-people-search solution.",
+        "id": "26ef9a9e-8eb8-4da6-8958-673ab1513158",
+        "version": "1.0.0.1"
+      }
+    ],
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "People.Read"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Presence.Read.All"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/nmi-people-search.sppkg"
+  }
+}
