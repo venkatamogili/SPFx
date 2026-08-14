@@ -1,6 +1,8 @@
-# NMI People Search - SPFx Web Part
+# People Search - SPFx Web Part
 
-SharePoint Framework web part for searching people by name, email, or department using Microsoft Graph API.
+A SharePoint Framework (SPFx) web part that lets employees search for colleagues by name, email, or department using Microsoft Graph API. Displays profile photos, job title, department, office location, and contact links (email, Teams chat, phone). Supports a dual-mode layout: a compact search widget on the home page that opens a full results page in a new tab.
+
+
 
 ## Features
 - Search by first name, last name, or email
